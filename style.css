@@ -1,0 +1,350 @@
+*{
+    margin: 0;
+    padding: 0;
+    width: auto;
+    
+}
+
+
+
+.bg{
+    background-color: rgb(4, 4, 4);
+}
+.centertext{
+    position: absolute;
+    top: 70%;
+    left: 45%;
+    color: rgb(152, 148, 148);
+    
+}
+.cent{
+    position: absolute;
+    top: 78%;
+    left: 44%;
+    color: rgb(152, 148, 148);
+    
+}
+.centertext, .cent {
+  width: auto;
+  text-align: center;
+}
+.cap{
+    width: 15vh;
+    height:15vh;
+    position:absolute;
+    top: 100%;
+    left: 80%;
+    opacity: 0.3;
+    filter: blur(5px);
+   
+}
+.davinci{
+    width: 30vh;
+    height:30vh;
+    position: absolute;
+    top: 88%;
+    left: 66%;
+     opacity: 0.3;
+     filter: blur(5px);
+   
+}
+.canva{
+    width: 25vh;
+    height:25vh;
+    position: absolute;
+    top: 75%;
+    left: 78%;
+     opacity: 0.3;
+     filter: blur(5px);
+   
+}
+.ps{
+    width: 15vh;
+    height:15vh;
+    position: absolute;
+    top: 70%;
+    left: 70%;
+     opacity: 0.3;
+   filter: blur(5px);
+}
+.uiux{
+    width: 15vh;
+    height:10vh;
+    position: absolute;
+    top: 65%;
+    left: 80%;
+     opacity: 0.3;
+     filter: blur(5px);
+   
+}
+.pr{
+    width: 25vh;
+    height:25vh;
+    position: absolute;
+    top: 44%;
+    left: 67%;
+     opacity: 0.3;
+     filter: blur(5px);
+   
+}
+.mern{
+    width: 35vh;
+    height:25vh;
+    position: absolute;
+    top: 66%;
+    right: 68%;
+     opacity: 0.5;
+     filter: blur(3.5px);
+   
+}
+.devops{
+    width: 18vh;
+    height:18vh;
+    position: absolute;
+    top: 99%;
+    right: 70%;
+     opacity: 0.6;
+     filter: blur(3.5px);
+   
+}
+.angular{
+    width: 30vh;
+    height:15vh;
+    position: absolute;
+    top: 88%;
+    right: 80%;
+     opacity: 0.5;
+     filter: blur(4px);
+   
+}
+.redux{
+    width: 10vh;
+    height:10vh;
+    position: absolute;
+    top: 78%;
+    right: 86%;
+     opacity: 0.5;
+     filter: blur(4px);
+   
+}
+.js{
+    width: 30vh;
+    height:30vh;
+    position: absolute;
+    top: 45%;
+    right: 81%;
+     opacity: 0.5;
+     filter: blur(4px);
+   
+}
+.figma{
+    width: 18vh;
+    height:18vh;
+    position: absolute;
+    top: 50%;
+    right: 65%;
+     opacity: 0.5;
+     filter: blur(4px);
+   
+}
+.abt{
+    color: rgb(145, 141, 141);
+    position:absolute;
+    padding: 0px 170px;
+    margin-top:-50px ;
+    text-align: center;
+    justify-content: center;
+    max-width: 100%;
+}
+.pabt{
+    color: rgb(152, 148, 148);
+    width: 100%;
+}
+.pabt1{
+    color: rgb(199, 5, 5);
+}
+.btns {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;      
+}
+
+.btn {
+    padding: 12px 25px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    color: rgb(196, 190, 190);
+    border: 2px solid rgb(93, 5, 5);
+    transition: 0.3s;
+    
+}
+
+
+
+
+.btn:hover {
+    background-color: rgb(84, 8, 8) ;
+    filter: blur(1px);
+    color: white;
+    transform: scale(1.05);
+}
+
+.skill{
+    background-color: rgba(68, 65, 65, 0.292) ;
+    box-shadow: 0 10px 30px rgba(92, 3, 3, 0.629);
+}
+
+.skills-container {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.skill-img {
+  width: 70px;
+  height: 70px;
+  margin: 0 20px;
+  object-fit: contain;
+}
+.projects-section {
+  position: relative;
+  width: 100%;
+  padding: 50px 20px;
+}
+
+.project-card {
+  position: sticky;
+  top: 80px;           /* card sticks here while scrolling */
+  background: #000000;
+  padding: 100px;
+  margin-bottom: 120px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(222, 3, 3, 0.156);
+  transition: transform 0.3s ease;
+}
+
+/* Small hover animation */
+.project-card:hover {
+  transform: scale(1.02);
+}
+
+.big-card {
+    width: 100%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #090909;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    box-shadow: 0 4px 25px rgba(234, 3, 3, 0.164);
+}
+
+.card-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.card-col.center img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+
+
+
+h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: rgb(149, 150, 151);
+}
+
+p {
+    font-size: 15px;
+    color: #ababab;
+}
+.blr1{
+    filter: blur(5px);
+}
+.contact-master {
+    width: 100%;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-master h2 {
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    width: 100%;
+    max-width: 1100px;
+}
+
+.contact-form, .contact-details {
+    background: rgb(17, 17, 17);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 25px rgba(251, 3, 3, 0.168);
+}
+
+.contact-form h3, .contact-details h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+
+
+.contact-details p {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.contact-details a {
+    text-decoration: none;
+    color: #0073ff;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #111; /* dark footer */
+    color: #fff;            /* white text */
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+
+
+
